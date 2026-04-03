@@ -76,5 +76,5 @@ src-tauri/Cargo.lock
 temp/
 scripts/
 *.exe
-*.md
+
 !ACEMCP.md
